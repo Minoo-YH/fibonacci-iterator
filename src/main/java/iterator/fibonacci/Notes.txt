@@ -1,0 +1,42 @@
+Fibonacci - Iterator Design Pattern
+
+Sequence:
+Defines the iterator contract.
+
+FibonacciSequence:
+Calculates the next number and creates an iterator.
+
+FibonacciIterator:
+Stores the state and manages iteration.
+
+Main:
+Starts the program, prints 10 numbers and stops.
+
+Execution flow:
+Main -> iterator() -> FibonacciIterator
+-> hasNext() -> next() -> generateNext()
+-> update state -> print -> stop after 10.
+
+Why Iterator?
+To access numbers one by one without exposing the logic.
+
+Why state inside Iterator?
+To keep each iterator independent.
+
+Why hasNext() returns true?
+The sequence has no mathematical end.
+
+Why break?
+To stop after 10 numbers.
+
+What does this mean?
+The current object.
+
+What does @Override mean?
+Implements or overrides an existing method.
+
+Ring vs Fibonacci:
+Ring stores elements. Fibonacci calculates them.
+
+Limitation:
+Integer has a limited range.
